@@ -4,6 +4,9 @@ Welcome to the Learning-CocosSharp wiki!
 
 I feel I am gona finish CocosSharp tutorials [CocosSharp](https://developer.xamarin.com/guides/cross-platform/game_development/cocossharp/) then I guess I will read a little bit about Cocos2d. Then familiarize my self with box2d. After what study a little bit of analytic geometry.
 
+# Links
+* [CocosSharp tutorial](https://developer.xamarin.com/guides/cross-platform/game_development/cocossharp/)
+
 # Books
 This list looks good. Think about reading:
 * [Level Up! The Guide to Great Video Game Design ](https://www.amazon.com/Level-Guide-Great-Video-Design/dp/1118877160/ref=sr_1_4?s=books&ie=UTF8&qid=1515337901&sr=1-4&keywords=game+development)
