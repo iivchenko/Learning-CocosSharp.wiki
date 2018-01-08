@@ -15,6 +15,7 @@ I guess I need to find some interesting game dev  blogs. This looks like a good 
 
 # Blogs
 [AlexHoratio](http://www.alexhoratio.co.uk/search?updated-max=2017-11-06T18:18:00Z&max-results=5&start=5&by-date=false)
+[Breaking open the black box](http://xelnath.com/)
 
 # Books
 This list looks good. Think about reading:
