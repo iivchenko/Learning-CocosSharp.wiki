@@ -6,6 +6,8 @@ I feel I am gona finish CocosSharp tutorials [CocosSharp](https://developer.xama
 
 I guess I need to find some interesting game dev  blogs. This looks like a good [starting point](https://blog.feedspot.com/game_development_blogs/)
 
+What is a Tile? What is an animation? What is a sprite? What differences?
+
 # Links
 * [CocosSharp tutorial](https://developer.xamarin.com/guides/cross-platform/game_development/cocossharp/)
 * [CocosSharp github](https://github.com/mono/CocosSharp)
