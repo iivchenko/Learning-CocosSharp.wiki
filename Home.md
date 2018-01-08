@@ -13,6 +13,9 @@ I guess I need to find some interesting game dev  blogs. This looks like a good 
 # Tools
 * [Tiled - tile world edetor](http://www.mapeditor.org/)
 
+# Blogs
+[AlexHoratio](http://www.alexhoratio.co.uk/search?updated-max=2017-11-06T18:18:00Z&max-results=5&start=5&by-date=false)
+
 # Books
 This list looks good. Think about reading:
 * [Level Up! The Guide to Great Video Game Design ](https://www.amazon.com/Level-Guide-Great-Video-Design/dp/1118877160/ref=sr_1_4?s=books&ie=UTF8&qid=1515337901&sr=1-4&keywords=game+development)
